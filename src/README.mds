@@ -1,41 +1,61 @@
-doc "Awesome Name" {
+doc "Awesome UAV Root Cause Analysis" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources, methodologies, frameworks, and case studies for performing root cause analysis (RCA) on Unmanned Aerial Vehicle (UAV) systems.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | UAV Root Cause Analysis (RCA) is essential for identifying and addressing failures, malfunctions, and performance issues in drone systems. This list is intended for aerospace engineers, flight test teams, drone operators, and research professionals.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Methodologies" {
+    | - [5 Whys Technique](https://www.mindtools.com/a7hhtci/the-5-whys) — A simple yet effective technique for identifying the root cause by asking "Why?" iteratively.
+    | - [Fishbone (Ishikawa) Diagram](https://asq.org/quality-resources/fishbone) — Visual tool for categorizing potential causes of a problem.
+    | - [Fault Tree Analysis (FTA)](https://www.nasa.gov/sites/default/files/atoms/files/fault_tree_handbook_with_aviation_extension.pdf) — A deductive failure analysis methodology.
+    | - [Failure Mode and Effects Analysis (FMEA)](https://asq.org/quality-resources/fmea) — Structured approach to identifying potential failure modes.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Aerospace & UAV-Specific RCA" {
+    | - [NASA Root Cause Analysis Guidance](https://ntrs.nasa.gov/api/citations/20090014935/downloads/20090014935.pdf) — Official NASA handbook on RCA applicable to aerospace and UAV systems.
+    | - [Small UAS Safety Case Development Guide](https://ntrs.nasa.gov/api/citations/20190001338/downloads/20190001338.pdf) — Includes guidance on identifying root causes in UAV systems.
+    | - [RTCA DO-178C Standard](https://www.rtca.org/content/publications) — Software considerations for airborne systems, applicable for software-related root cause analysis in UAVs.
+  }
+
+  section "Tools & Software" {
+    | - [Apollo Root Cause Analysis Software](https://www.apollorca.com/software/) — Professional software for complex RCA in aerospace and UAV industries.
+    | - [TapRooT®](https://www.taproot.com/) — Comprehensive RCA software used in aviation and safety-critical industries.
+    | - [FRACAS (Failure Reporting, Analysis, and Corrective Action System)](https://en.wikipedia.org/wiki/Failure_reporting,_analysis,_and_corrective_action_system) — Standard aerospace system for managing failure reports and root cause tracking.
+  }
+
+  section "Checklists & Templates" {
+    | - [UAV Failure Reporting Template (Example)](https://uavcoach.com/drone-crash-report-template/) — Community template for UAV incident reporting.
+    | - [Basic Root Cause Analysis Template (ASQ)](https://asq.org/quality-resources/root-cause-analysis) — General template adaptable for UAV scenarios.
+    | - [Aerospace RCA Checklist Example](https://www.aviationpros.com/aircraft/maintenance-providers/maintenance-training/article/12153482/root-cause-analysis-for-aircraft-maintenance) — Adaptable checklist format.
+  }
+
+  section "Case Studies" {
+    | - [UAV Incident Root Cause Examples (NASA)](https://ntrs.nasa.gov/citations/20150019714) — Case studies from NASA on UAV incident investigations.
+    | - [DJI UAV Incident Reports](https://forum.dji.com/) — Community-shared incident reports with discussion of root causes.
+  }
+
+  section "Communities & Forums" {
+    | - [DIY Drones](https://diydrones.com/) — Forums discussing UAV system issues and troubleshooting.
+    | - [UAV Coach Community](https://community.uavcoach.com/) — Community forum covering UAV operations and failure reports.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome UAV Flight Test Planning](https://github.com/brandonhimpfen/awesome-uav-flight-test-planning)**
+    | - **[Awesome Drone Engineers](https://github.com/brandonhimpfen/awesome-drone-engineers)**
+    | - **[Awesome Aerospace Engineering](https://github.com/brandonhimpfen/awesome-aerospace-engineering)**
+    | - **[Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics)**
   }
 
   section "Contribute" {
@@ -45,17 +65,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
