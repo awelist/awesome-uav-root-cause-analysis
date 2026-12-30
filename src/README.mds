@@ -24,12 +24,15 @@ toc = auto
     | - [Apollo Root Cause Analysis Software](https://www.apollorca.com/software/) — Professional software for complex RCA in aerospace and UAV industries.
     | - [TapRooT®](https://www.taproot.com/) — Comprehensive RCA software used in aviation and safety-critical industries.
     | - [FRACAS (Failure Reporting, Analysis, and Corrective Action System)](https://en.wikipedia.org/wiki/Failure_reporting,_analysis,_and_corrective_action_system) — Standard aerospace system for managing failure reports and root cause tracking.
+    | - [flightcheck](https://github.com/mealadev/flightcheck) — Automated post-flight root-cause diagnostics for vibration spikes, EKF innovations, and voltage sag.
+    | - [Meala](https://github.com/mealadev/meala) — Cross-stack flight log database and multi-log comparison platform for incident investigation.
   }
 
   section "Checklists & Templates" {
     | - [UAV Failure Reporting Template (Example)](https://uavcoach.com/drone-crash-report-template/) — Community template for UAV incident reporting.
     | - [Basic Root Cause Analysis Template (ASQ)](https://asq.org/quality-resources/root-cause-analysis) — General template adaptable for UAV scenarios.
     | - [Aerospace RCA Checklist Example](https://www.aviationpros.com/aircraft/maintenance-providers/maintenance-training/article/12153482/root-cause-analysis-for-aircraft-maintenance) — Adaptable checklist format.
+    | - [meala-jupyter](https://github.com/mealadev/meala-jupyter) — Local-first Jupyter and Python forensic notebooks for post-flight root-cause analysis.
   }
 
   section "Case Studies" {
@@ -47,6 +50,8 @@ toc = auto
     | - [Awesome Drone Engineers](https://github.com/awelist/awesome-drone-engineers)
     | - [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering)
     | - [Awesome Robotics](https://github.com/awelist/awesome-robotics)
+    | - [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis)
+    | - [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy)
   }
 
   section "Contribute" {
